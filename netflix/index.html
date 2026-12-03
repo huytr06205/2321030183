@@ -4,104 +4,98 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-
+    <title>Vua bựa</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-
+    <!--Đầu trang-->
     <header>
-        <!-- danh mục-->
-
+        <!--Danh mục-->
         <nav class="danh-muc">
             <ul class="danh-sach-muc">
-                <img class="logo" src="../anh/logo.svg" alt="">
-                <li class="muc dang-chon"><a class="lien-ket-muc" href="#">Trang chủ</a></li>
-                <li class="muc"><a class="lien-ket-muc" href="#">Movies</a></li>
-                <li class="muc"><a class="lien-ket-muc" href="#">New & Popular</a></li>
-                <li class="muc"><a class="lien-ket-muc" href="#">My List</a></li>
+                <img class="logo" src="logo.svg" alt="">
+                <li class="muc"><a class="lien-ket-muc dang-chon" href="#">Trang chủ</a></li>
+                <li class="muc"><a class="lien-ket-muc" href="#">Nhân vật</a></li>
+                <li class="muc"><a class="lien-ket-muc" href="#">Series</a></li>
+                <li class="muc"><a class="lien-ket-muc" href="#">Phim</a></li>
+                <li class="muc"><a class="lien-ket-muc" href="#">Mới và phổ biến</a></li>
+                <li class="muc"><a class="lien-ket-muc" href="#">Netflix của tôi</a></li>
+                <li class="muc"><a class="lien-ket-muc" href="#">Duyệt tìm theo ngôn ngữ</a></li>
+
             </ul>
 
-
         </nav>
-
-        <div class="chuc-nang">
-            <img class="avata" src="../anh/treem.jpg" alt="">
-
-
+        <div class="chuc-nang" ;>
+            <img class="avatar" src="avatar.jpg" alt="">
         </div>
+
+
     </header>
 
-    <!-- noi dung cua trang -->
-
+    <!--Nội dung chính trang-->
     <main>
+        <div class="banner" ;>
 
-        <!-- Banner -->
-        <div class="banner">
-            <iframe class="banner-video" src="https://www.youtube.com/embed/cXpP9v3IQk8?si=ZbnleyJwLkUWEQjK" title="ganh me">
-    </iframe>
+            <iframe class="video" src="https://www.youtube.com/embed/uGUVh8UEhHM?si=w8jL5EV0yY1wIuTQ"></iframe>
+            <h1>gánh mẹ</h1>
+
         </div>
-
-
-        <!-- Thể loại phim -->
+        <!--Thể loại-->
         <div class="the-loai">
-
             <div class="ten-the-loai">
-                <h2>Phim nổi bật</h2>
+                <h3> Top phim bựa</h3>
             </div>
 
-
-            <!-- Danh sách phim -->
-            <!-- Danh sách phim -->
             <div class="danh-sach-phim">
 
-
-                <div class="phim">
-                    <div onclick="chonbai(1)">
-                        <img class="anh-phim" src="../anh/anh1.png" onclick="chonbai(1)" alt="">
-                        <p>gánh mẹ</p>
-                    </div>
-                    á\ </div>
-
-                <div class="phim">
-                    <img class="anh-phim" src="../anh/anh 2.png" onclick="chonbai(2)" alt="">
+                <div onclick="chonPhim(1)" class="phim">
+                    <img src="../anh/anh 2.png" alt="">
+                    <p>gánh mẹ</p>
                 </div>
-
-                <div class="phim">
-                    <img class="anh-phim" src="../anh/anh 3.png" onclick="chonbai(3)" alt="">
+                <div onclick="chonPhim(2)" class="phim">
+                    <img src="../anh/anh 3.png" alt="">
+                    <p>chuyện người con gái</p>
                 </div>
-
-                <div class="phim">
-                    <img class="anh-phim" src="../anh/anh 4.png" onclick="chonbai(4)" alt="">
+                <div onclick="chonPhim(3)" class="phim">
+                    <img src="../anh/anh 4.png" alt="">
+                    <p>sầu tìm thiệp hồng</p>
                 </div>
-
-                <div class="phim">
-                    <img class="anh-phim" src="../anh/anh 5.png" onclick="chonbai(5)" alt="">
+                <div onclick="chonPhim(4)" class="phim">
+                    <img src="../anh/anh 5.png" alt="">
+                    <p>những ngày chưa nhập ngũ</p>
                 </div>
-
+                <div onclick="chonPhim(5)" class="phim">
+                    <img src="../anh/anh 7.png" alt="">
+                    <p>đắp mộ cuộc tình</p>
+                </div>
             </div>
+        </div>
+        <br>
+        <br>
+        <br>
+        <br>
 
-        </div><br><br>
 
 
+        <div class="lien-ket-chan-trang">
+            <a href="#">Mô tả âm thanh</a>
+            <a href="#">Trợ giúp</a>
+            <a href="#">Thẻ quà tặng</a>
 
-        </div><br><br>
+            <a href="#">Điều khoản sử dụng</a>
+            <a href="#">Quyền riêng tư</a>
+            <a href="#">Tùy chọn cookie</a>
+
+            <a href="#">Thông tin doanh nghiệp</a>
+            <a href="#">Liên hệ với chúng tôi</a>
+            <a href="#">Trung tâm truyền thông</a>
 
         </div>
 
-        </div>
 
-    </main>
-
-    <script src="script.js"></script>
-
-
-
-
-
-
-
+        </footer>
+        <script src="script.js"></script>
 </body>
 
 </html>

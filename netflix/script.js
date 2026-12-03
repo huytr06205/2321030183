@@ -1,45 +1,44 @@
-var danhSachBaiHat = [{
-    id: 1,
-    ten: "Gánh mẹ",
-    duongDanAnh: "",
-    duongDanYoutube: "https://www.youtube.com/embed/cXpP9v3IQk8"
-}, {
-    id: 2,
-    ten: "em ơi lâu đài tình ái",
-    duongDanAnh: "../anh/anh 2.png",
-    duongDanYoutube: "https://www.youtube.com/embed/OzOHyowIzgg"
-}, {
-    id: 3,
-    ten: "đắp mộ",
-    duongDanAnh: "../anh/anh 3.png",
-    duongDanYoutube: "https://www.youtube.com/embed/emH2LgE-4SE"
-}, {
-    id: 4,
-    ten: "BOMMAN",
-    duongDanAnh: "../anh/anh 4.png",
-    duongDanYoutube: "https://www.youtube.com/embed/CYLY7ZTg0Cs"
-}, {
-    id: 5,
-    ten: "hoa phượng đỏ",
-    duongDanAnh: "../anh/anh 5.png",
-    duongDanYoutube: "https://www.youtube.com/embed/K5p09EGkQuU"
-}];
+var danhSachVid = [{
+        id: 1,
+        ten: "gánh mẹ",
+        duongDanAnh: "../",
+        duongDanYoutube: "https://www.youtube.com/embed/RVP5N4QXHeQ?si=c7JeRkndITvvbtkW"
+    },
+    {
+        id: 2,
+        ten: "sầu tím thiệp hồng",
+        duongDanAnh: "",
+        duongDanYoutube: "https://www.youtube.com/embed/RVP5N4QXHeQ?si=c7JeRkndITvvbtkW"
 
-function chonbai(id) {
+    },
+    {
+        id: 3,
+        ten: "sau tim thiep hong",
+        duongDanAnh: "sầu tím thiệp hồng",
+        duongDanYoutube: "https://www.youtube.com/embed/RVP5N4QXHeQ?si=c7JeRkndITvvbtkW"
 
-    // Tìm bài hát theo ID
-    var baiDuocChon = danhSachBaiHat.find(function(bai) {
-        return bai.id == id;
-    });
+    },
+    {
+        id: 4,
+        ten: "chuyện người con gái",
+        duongDanAnh: "",
+        duongDanYoutube: "https://www.youtube.com/embed/RVP5N4QXHeQ?si=c7JeRkndITvvbtkW"
 
-    // Nếu tìm thấy bài hát
-    if (baiDuocChon) {
+    },
+    {
+        id: 5,
+        ten: "bột ngô dang răng to",
+        duongDanAnh: "",
+        duongDanYoutube: "hhttps://www.youtube.com/embed/RVP5N4QXHeQ?si=c7JeRkndITvvbtkW"
 
-        // Lấy khung video
-        var video = document.getElementById("video-banner");
+    },
+];
 
-        // Thay đổi video
-        video.src = baiDuocChon.duongDanYoutube + "?autoplay=1";
-
+function chonPhim(id) {
+    for (let i = 0; i < danhSachVid.length; i++) {
+        if (danhSachVid[i].id == id) {
+            document.getElementsByClassName("video")[0].src = danhSachVid[i].duongDanYoutube
+        }
     }
+
 }
