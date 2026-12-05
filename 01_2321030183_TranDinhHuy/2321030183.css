@@ -1,0 +1,78 @@
+.danh-muc {}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 20px;
+    align-items: center;
+    background-color: rgba(25, 199, 230, 0.356);
+}
+
+.muc {
+    padding: 10px 20px;
+    border-radius: 20px;
+}
+
+.danh-sach-muc {
+    list-style: none;
+    display: flex;
+    gap: 10px;
+    padding: 0%;
+}
+
+.lien-ket-muc {
+    text-decoration: none;
+    color: #ffffff;
+}
+
+.logo {
+    width: 5%
+}
+
+.tieu-de {
+    margin: 0;
+    color: #3b4d5f;
+    font-size: 16px;
+    font-weight: normal;
+}
+
+.khung {
+    width: 96%;
+    min-height: 250px;
+    margin: 20 auto 20px;
+    border: 1px solid #2fa4e7;
+    border-radius: 10px;
+    box-shadow: 0 2px 3px rgba(0, 0, 0, 0.15);
+    background-color: white;
+    overflow: hidden;
+}
+
+.noidung {
+    width: 96%;
+    min-height: 250px;
+    margin: 0 auto 20px;
+    border: 1px solid #2fa4e7;
+    border-radius: 10px;
+    box-shadow: 0 2px 3px rgba(0, 0, 0, 0.15);
+    background-color: white;
+    overflow: hidden;
+}
+
+.danh-sach-phim {
+    display: flex;
+    justify-content: space-between;
+}
+
+.phim {
+    width: 33%;
+    height: 100vh;
+    .anh-phim {
+        width: 100%;
+        height: 60vh;
+        object-fit: cover;
+        border-radius: 10px;
+        background-color: blue;
+    }
+}
+
+.tieudenoidung {}
