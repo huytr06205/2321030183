@@ -69,6 +69,9 @@
                     break;
                 case "xoataikhoan":
                     include("xoataikhoan.php");
+                    break;
+                case ("themmoiphim"):
+                    include("themmoiphim.php");
                     break;    
                     
             } 
